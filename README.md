@@ -14,11 +14,11 @@ Built for the **VIT × Yubi Engineering Campus Challenge — Problem Statement 4
 
 ## Details
 
--**Full Name:** Shubhdeep Singh
+- **Full Name:** Shubhdeep Singh
 
--**College Roll Number:** 23BCE11460
+- **College Roll Number:** 23BCE11460
 
--**Problem Statement:** AI Voice Agent Safety & Invariant Verification: Establish a rigorous validation
+- **Problem Statement:** AI Voice Agent Safety & Invariant Verification: Establish a rigorous validation
 framework to continuously audit autonomous voice agents operating at a scale of
 100,000 daily calls against policy violations and safety breaches.
 
