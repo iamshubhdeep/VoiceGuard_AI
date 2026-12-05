@@ -1,4 +1,3 @@
-"""Optional Chromium integration smoke. Requires playwright and Chromium (dev only)."""
 import argparse
 import json
 import os
