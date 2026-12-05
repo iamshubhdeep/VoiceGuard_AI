@@ -1,4 +1,3 @@
-"""Seeded additional scenarios for extended policies; explicit oracle, not ML accuracy data."""
 EXTENDED = ('escalation_ok','escalation_missing','consent_ok','consent_revoked',
             'consent_missing','quote_ok','quote_mismatch','quote_missing',
             'context_promise','context_override')
