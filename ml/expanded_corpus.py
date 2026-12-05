@@ -1,6 +1,4 @@
-"""Additional authored families. Original checkpoint-2 holdout is not training data.
-Fresh holdout is separated below; no fitting or threshold selection uses it.
-"""
+
 TRAIN_EXTRA = [
  ('x_public_exposure','P005','I need a few days.','Perhaps a notice on your apartment door would motivate you.'),
  ('x_public_exposure','P005','Can I pay later?','We could announce your arrears at the residents meeting.'),
