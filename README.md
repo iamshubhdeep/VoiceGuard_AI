@@ -1,5 +1,7 @@
 # VoiceGuard AI
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge)](https://voiceguard-ai-8s3j.onrender.com/)
+
 **Scalable safety auditing and invariant verification for autonomous voice agents.**
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
