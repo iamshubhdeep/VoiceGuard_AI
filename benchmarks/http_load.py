@@ -1,8 +1,3 @@
-"""Small real-HTTP load demo against a running local VoiceGuard API.
-
-Uses synthetic calls and fixed IDs (rerun to exercise idempotency). This is a
-closed-loop client experiment, not an arrival-rate or production SLA test.
-"""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import json
