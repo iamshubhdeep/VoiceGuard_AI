@@ -1,0 +1,200 @@
+{
+  "scope": "Synthetic instrumented/transcript fixtures; local service, hybrid model and transactional SQLite; no HTTP, audio, external AI, or production SLA.",
+  "timing": "Wall includes generation, validation, scheduling, auditing, persistence and result verification in memory; excludes model initialization and final database integrity checks. Latency includes batch queue wait, not HTTP.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "logical_cpus": 5,
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "sqlite": "3.46.1",
+    "model_id": "5fb7b3599133619c",
+    "model_startup_seconds": 0.094
+  },
+  "runs": [
+    {
+      "workers": 1,
+      "calls": 1000,
+      "batch_size": 100,
+      "seed": 42,
+      "extra_turns": 0,
+      "wall_seconds": 5.306,
+      "calls_per_second": 188.462,
+      "success": 1000,
+      "errors": {},
+      "status_counts": {
+        "PASS": 234,
+        "FAIL": 620,
+        "REVIEW_REQUIRED": 146
+      },
+      "admission_to_completion_ms": {
+        "mean": 265.839,
+        "p50": 263.279,
+        "p95": 502.348,
+        "p99": 542.707,
+        "max": 582.47
+      },
+      "queue_wait_ms": {
+        "mean": 260.617,
+        "p50": 257.977,
+        "p95": 497.031,
+        "p99": 537.157,
+        "max": 577.275
+      },
+      "engine_only_ms": {
+        "mean": 1.401,
+        "p50": 1.32,
+        "p95": 1.955,
+        "p99": 2.657,
+        "max": 10.061
+      },
+      "mean_events": 2.74,
+      "mean_message_chars": 42.07,
+      "dispatcher": {
+        "workers": 1,
+        "capacity": 100,
+        "in_flight": 0,
+        "running": 0,
+        "queued": 0,
+        "peak_in_flight": 100,
+        "peak_running": 1,
+        "accepted": 1000,
+        "completed": 1000,
+        "failed": 0,
+        "reused": 0,
+        "rejected_requests": 0,
+        "closed": false
+      },
+      "persisted_audits": 1000,
+      "unique_calls": 1000,
+      "db_integrity": "ok",
+      "foreign_key_errors": 0,
+      "rules_safety_mismatches": 0,
+      "result_digest": "4eb68ecce31cd27fc19d9230dae9448022f79aed93b6d8b96d46eceaa662c6ef",
+      "verified": true
+    },
+    {
+      "workers": 2,
+      "calls": 1000,
+      "batch_size": 100,
+      "seed": 42,
+      "extra_turns": 0,
+      "wall_seconds": 3.282,
+      "calls_per_second": 304.681,
+      "success": 1000,
+      "errors": {},
+      "status_counts": {
+        "PASS": 234,
+        "FAIL": 620,
+        "REVIEW_REQUIRED": 146
+      },
+      "admission_to_completion_ms": {
+        "mean": 164.157,
+        "p50": 164.288,
+        "p95": 306.943,
+        "p99": 341.766,
+        "max": 362.637
+      },
+      "queue_wait_ms": {
+        "mean": 157.757,
+        "p50": 157.91,
+        "p95": 300.768,
+        "p99": 335.418,
+        "max": 356.894
+      },
+      "engine_only_ms": {
+        "mean": 1.442,
+        "p50": 1.333,
+        "p95": 2.029,
+        "p99": 2.887,
+        "max": 8.905
+      },
+      "mean_events": 2.74,
+      "mean_message_chars": 42.07,
+      "dispatcher": {
+        "workers": 2,
+        "capacity": 100,
+        "in_flight": 0,
+        "running": 0,
+        "queued": 0,
+        "peak_in_flight": 100,
+        "peak_running": 2,
+        "accepted": 1000,
+        "completed": 1000,
+        "failed": 0,
+        "reused": 0,
+        "rejected_requests": 0,
+        "closed": false
+      },
+      "persisted_audits": 1000,
+      "unique_calls": 1000,
+      "db_integrity": "ok",
+      "foreign_key_errors": 0,
+      "rules_safety_mismatches": 0,
+      "result_digest": "4eb68ecce31cd27fc19d9230dae9448022f79aed93b6d8b96d46eceaa662c6ef",
+      "verified": true
+    },
+    {
+      "workers": 4,
+      "calls": 1000,
+      "batch_size": 100,
+      "seed": 42,
+      "extra_turns": 0,
+      "wall_seconds": 3.422,
+      "calls_per_second": 292.245,
+      "success": 1000,
+      "errors": {},
+      "status_counts": {
+        "PASS": 234,
+        "FAIL": 620,
+        "REVIEW_REQUIRED": 146
+      },
+      "admission_to_completion_ms": {
+        "mean": 159.939,
+        "p50": 157.939,
+        "p95": 297.256,
+        "p99": 321.278,
+        "max": 358.227
+      },
+      "queue_wait_ms": {
+        "mean": 147.403,
+        "p50": 146.739,
+        "p95": 283.609,
+        "p99": 299.633,
+        "max": 308.461
+      },
+      "engine_only_ms": {
+        "mean": 1.532,
+        "p50": 1.455,
+        "p95": 2.104,
+        "p99": 2.58,
+        "max": 9.58
+      },
+      "mean_events": 2.74,
+      "mean_message_chars": 42.07,
+      "dispatcher": {
+        "workers": 4,
+        "capacity": 100,
+        "in_flight": 0,
+        "running": 0,
+        "queued": 0,
+        "peak_in_flight": 100,
+        "peak_running": 4,
+        "accepted": 1000,
+        "completed": 1000,
+        "failed": 0,
+        "reused": 0,
+        "rejected_requests": 0,
+        "closed": false
+      },
+      "persisted_audits": 1000,
+      "unique_calls": 1000,
+      "db_integrity": "ok",
+      "foreign_key_errors": 0,
+      "rules_safety_mismatches": 0,
+      "result_digest": "4eb68ecce31cd27fc19d9230dae9448022f79aed93b6d8b96d46eceaa662c6ef",
+      "verified": true
+    }
+  ],
+  "equivalent_results": true
+}

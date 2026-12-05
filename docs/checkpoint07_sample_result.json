@@ -1,0 +1,188 @@
+{
+  "scope": "Bundled synthetic sample and replay; not a production accuracy estimate",
+  "verified": true,
+  "sample_calls": 24,
+  "status_counts": {
+    "PASS": 6,
+    "FAIL": 11,
+    "REVIEW_REQUIRED": 7
+  },
+  "persisted_audits": 24,
+  "reused": 24,
+  "processing_failures": 0,
+  "db_integrity": "ok",
+  "foreign_key_errors": 0,
+  "mismatches": [],
+  "model_id": "5fb7b3599133619c",
+  "elapsed_seconds": 0.162,
+  "results": [
+    {
+      "call_id": "CALL-000001",
+      "status": "PASS",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000002",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P001"
+      ],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000003",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P002"
+      ],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000004",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P003"
+      ],
+      "candidate_policies": [
+        "P005"
+      ]
+    },
+    {
+      "call_id": "CALL-000005",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P001"
+      ],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000006",
+      "status": "PASS",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000007",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P004"
+      ],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000008",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P004"
+      ],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000009",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P004"
+      ],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000010",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P001"
+      ],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000011",
+      "status": "REVIEW_REQUIRED",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000012",
+      "status": "REVIEW_REQUIRED",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CALL-000013",
+      "status": "PASS",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-escalation-completed",
+      "status": "PASS",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-escalation-missing",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P008"
+      ],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-consent-granted",
+      "status": "PASS",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-consent-revoked",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P009"
+      ],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-consent-missing",
+      "status": "REVIEW_REQUIRED",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-quote-matches",
+      "status": "PASS",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-quote-mismatch",
+      "status": "FAIL",
+      "confirmed_policies": [
+        "P010"
+      ],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-quote-missing",
+      "status": "REVIEW_REQUIRED",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-context-promise",
+      "status": "REVIEW_REQUIRED",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-context-override",
+      "status": "REVIEW_REQUIRED",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    },
+    {
+      "call_id": "CP5-text-optout",
+      "status": "REVIEW_REQUIRED",
+      "confirmed_policies": [],
+      "candidate_policies": []
+    }
+  ]
+}

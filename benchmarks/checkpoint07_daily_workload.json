@@ -1,0 +1,78 @@
+{
+  "scope": "Synthetic instrumented/transcript fixtures; local service, hybrid model and transactional SQLite; no HTTP, audio, external AI, or production SLA.",
+  "timing": "Wall includes generation, validation, scheduling, auditing, persistence and result verification in memory; excludes model initialization and final database integrity checks. Latency includes batch queue wait, not HTTP.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "logical_cpus": 5,
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "sqlite": "3.46.1",
+    "model_id": "5fb7b3599133619c",
+    "model_startup_seconds": 0.082
+  },
+  "runs": [
+    {
+      "workers": 2,
+      "calls": 100000,
+      "batch_size": 100,
+      "seed": 42,
+      "extra_turns": 0,
+      "wall_seconds": 238.349,
+      "calls_per_second": 419.553,
+      "success": 100000,
+      "errors": {},
+      "status_counts": {
+        "PASS": 22820,
+        "FAIL": 61796,
+        "REVIEW_REQUIRED": 15384
+      },
+      "admission_to_completion_ms": {
+        "mean": 119.046,
+        "p50": 118.007,
+        "p95": 224.126,
+        "p99": 254.486,
+        "max": 369.021
+      },
+      "queue_wait_ms": {
+        "mean": 114.432,
+        "p50": 113.397,
+        "p95": 219.283,
+        "p99": 249.21,
+        "max": 363.557
+      },
+      "engine_only_ms": {
+        "mean": 1.075,
+        "p50": 1.022,
+        "p95": 1.362,
+        "p99": 1.97,
+        "max": 72.547
+      },
+      "mean_events": 2.7,
+      "mean_message_chars": 41.87,
+      "dispatcher": {
+        "workers": 2,
+        "capacity": 100,
+        "in_flight": 0,
+        "running": 0,
+        "queued": 0,
+        "peak_in_flight": 100,
+        "peak_running": 2,
+        "accepted": 100000,
+        "completed": 100000,
+        "failed": 0,
+        "reused": 0,
+        "rejected_requests": 0,
+        "closed": false
+      },
+      "persisted_audits": 100000,
+      "unique_calls": 100000,
+      "db_integrity": "ok",
+      "foreign_key_errors": 0,
+      "rules_safety_mismatches": 0,
+      "result_digest": "6c5d8aee891f5cc598289ad56e8e011b929600f68be1398020abcb18e04364d0",
+      "verified": true
+    }
+  ],
+  "equivalent_results": true
+}

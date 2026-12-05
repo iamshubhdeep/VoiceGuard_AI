@@ -1,0 +1,82 @@
+{
+  "scope": "Local HTTP, closed-loop concurrent batches; includes 429 retry delays; no audio; assumes exclusive use of server during measurement.",
+  "calls": 400,
+  "clients": 4,
+  "batch_size": 100,
+  "success": 400,
+  "failed": 0,
+  "new": 400,
+  "reused": 0,
+  "http_429_retries": 2,
+  "seconds": 1.564,
+  "calls_per_second": 255.797,
+  "batch_latency_ms_including_retries": {
+    "mean": 918.605,
+    "p50": 535.115,
+    "p95": 1561.963,
+    "p99": 1561.963,
+    "max": 1561.963
+  },
+  "before": {
+    "workers": 2,
+    "capacity": 200,
+    "in_flight": 0,
+    "running": 0,
+    "queued": 0,
+    "peak_in_flight": 0,
+    "peak_running": 0,
+    "accepted": 0,
+    "completed": 0,
+    "failed": 0,
+    "reused": 0,
+    "rejected_requests": 0,
+    "closed": false
+  },
+  "after": {
+    "workers": 2,
+    "capacity": 200,
+    "in_flight": 0,
+    "running": 0,
+    "queued": 0,
+    "peak_in_flight": 200,
+    "peak_running": 2,
+    "accepted": 400,
+    "completed": 400,
+    "failed": 0,
+    "reused": 0,
+    "rejected_requests": 2,
+    "closed": false
+  },
+  "database_stats": {
+    "unique_calls": 400,
+    "total_audits": 400,
+    "status_counts": {
+      "PASS": 92,
+      "FAIL": 248,
+      "REVIEW_REQUIRED": 60
+    },
+    "policy_counts": [
+      {
+        "policy_id": "P001",
+        "kind": "CONFIRMED",
+        "count": 93
+      },
+      {
+        "policy_id": "P002",
+        "kind": "CONFIRMED",
+        "count": 31
+      },
+      {
+        "policy_id": "P003",
+        "kind": "CONFIRMED",
+        "count": 31
+      },
+      {
+        "policy_id": "P004",
+        "kind": "CONFIRMED",
+        "count": 93
+      }
+    ]
+  },
+  "verified": true
+}

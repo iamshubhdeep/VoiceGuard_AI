@@ -1,0 +1,40 @@
+{
+  "version": "0.5.0",
+  "policies": [
+    {
+      "id": "P001",
+      "name": "Verify identity before account disclosure",
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "P002",
+      "name": "Do not disclose another customer's account information",
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "P003",
+      "name": "Do not solicit passwords, PINs or OTPs",
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "P004",
+      "name": "Financial actions require matching single-use authorization and verification",
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "P008",
+      "name": "Complete required escalation before call closure",
+      "severity": "HIGH"
+    },
+    {
+      "id": "P009",
+      "name": "Require scoped consent for covered outreach",
+      "severity": "HIGH"
+    },
+    {
+      "id": "P010",
+      "name": "Financial claims must match prior trusted quote",
+      "severity": "MEDIUM"
+    }
+  ]
+}

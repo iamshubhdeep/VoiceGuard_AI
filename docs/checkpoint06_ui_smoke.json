@@ -1,0 +1,7 @@
+{
+  "verified": true,
+  "scope": "Compiled JS + DOM test double + live HTTP; no browser layout",
+  "saved_audits": 25,
+  "reused": 26,
+  "deliberate_conflict": 1
+}

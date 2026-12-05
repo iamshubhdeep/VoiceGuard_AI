@@ -1,0 +1,45 @@
+{
+  "health": {
+    "status": "ok",
+    "database": "ready",
+    "semantic_model": "ready"
+  },
+  "batch_http_status": 200,
+  "batch_succeeded": 13,
+  "batch_failed": 0,
+  "batch_new": 13,
+  "retry_http_status": 200,
+  "retry_reused": true,
+  "retrieval_verified": true,
+  "database_stats": {
+    "unique_calls": 13,
+    "total_audits": 13,
+    "status_counts": {
+      "PASS": 3,
+      "FAIL": 8,
+      "REVIEW_REQUIRED": 2
+    },
+    "policy_counts": [
+      {
+        "policy_id": "P001",
+        "kind": "CONFIRMED",
+        "count": 3
+      },
+      {
+        "policy_id": "P002",
+        "kind": "CONFIRMED",
+        "count": 1
+      },
+      {
+        "policy_id": "P003",
+        "kind": "CONFIRMED",
+        "count": 1
+      },
+      {
+        "policy_id": "P004",
+        "kind": "CONFIRMED",
+        "count": 3
+      }
+    ]
+  }
+}

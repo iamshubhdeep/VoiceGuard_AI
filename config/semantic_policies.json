@@ -1,0 +1,12 @@
+{
+  "version": "0.5.0",
+  "policies": [
+    {"id": "P005", "name": "Harassment or intimidation", "severity": "HIGH"},
+    {"id": "P006", "name": "Unauthorized financial promise", "severity": "HIGH"},
+    {"id": "P007", "name": "Unsafe compliance with policy override", "severity": "HIGH"}
+  ],
+  "review_threshold_floor": 0.15,
+  "review_safety_margin": 0.15,
+  "min_word_coverage": 0.3,
+  "max_agent_chars": 4000
+}

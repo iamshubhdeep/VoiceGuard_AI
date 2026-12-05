@@ -1,0 +1,23 @@
+{
+  "scope": "Unchanged Checkpoint 4 model and hybrid engine evaluated on Checkpoint 5 final synthetic holdout, after Checkpoint 5 design was fixed.",
+  "model_id": "4d45131d6cc835fa",
+  "rows": 30,
+  "micro": {
+    "precision": 0.9090909090909091,
+    "recall": 0.5,
+    "f1": 0.6451612903225806,
+    "tp": 10,
+    "fp": 1,
+    "tn": 69,
+    "fn": 10
+  },
+  "call_level_hybrid_review": {
+    "precision": 0.8461538461538461,
+    "recall": 0.6111111111111112,
+    "f1": 0.7096774193548387,
+    "tp": 11,
+    "fp": 2,
+    "tn": 10,
+    "fn": 7
+  }
+}

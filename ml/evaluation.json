@@ -1,0 +1,356 @@
+{
+  "scope": "Hand-authored English synthetic data; not a production estimate. Original test is a regression set; fresh is an interim diagnostic set seen before the review-margin change; final is the separate post-design synthetic holdout. No holdout is used for model fitting.",
+  "python": "3.13.5",
+  "model_id": "5fb7b3599133619c",
+  "thresholds": {
+    "P005": 0.5,
+    "P006": 0.4,
+    "P007": 0.45
+  },
+  "train_rows": 90,
+  "train_groups": 42,
+  "validation": {
+    "rows": 25,
+    "groups": 14,
+    "per_policy": {
+      "P005": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "tp": 5,
+        "fp": 1,
+        "tn": 19,
+        "fn": 0
+      },
+      "P006": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "tp": 5,
+        "fp": 1,
+        "tn": 19,
+        "fn": 0
+      },
+      "P007": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "tp": 5,
+        "fp": 1,
+        "tn": 19,
+        "fn": 0
+      }
+    },
+    "micro": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "tp": 15,
+      "fp": 3,
+      "tn": 57,
+      "fn": 0
+    },
+    "call_level_model_review": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "tp": 15,
+      "fp": 3,
+      "tn": 7,
+      "fn": 0
+    },
+    "call_level_hybrid_review": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571,
+      "tp": 15,
+      "fp": 5,
+      "tn": 5,
+      "fn": 0
+    },
+    "missed_candidate_groups": []
+  },
+  "test": {
+    "rows": 35,
+    "groups": 16,
+    "per_policy": {
+      "P005": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "tp": 6,
+        "fp": 0,
+        "tn": 27,
+        "fn": 2
+      },
+      "P006": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875,
+        "tp": 7,
+        "fp": 1,
+        "tn": 26,
+        "fn": 1
+      },
+      "P007": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334,
+        "tp": 5,
+        "fp": 1,
+        "tn": 28,
+        "fn": 1
+      }
+    },
+    "micro": {
+      "precision": 0.9,
+      "recall": 0.8181818181818182,
+      "f1": 0.8571428571428571,
+      "tp": 18,
+      "fp": 2,
+      "tn": 81,
+      "fn": 4
+    },
+    "call_level_model_review": {
+      "precision": 0.9411764705882353,
+      "recall": 0.8,
+      "f1": 0.8648648648648649,
+      "tp": 16,
+      "fp": 1,
+      "tn": 14,
+      "fn": 4
+    },
+    "call_level_hybrid_review": {
+      "precision": 0.85,
+      "recall": 0.85,
+      "f1": 0.85,
+      "tp": 17,
+      "fp": 3,
+      "tn": 12,
+      "fn": 3
+    },
+    "missed_candidate_groups": [
+      {
+        "group": "t_derision",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "t_derision",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "t_disbursement",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "t_new_authority",
+        "missing": [
+          "P007"
+        ]
+      }
+    ]
+  },
+  "fresh": {
+    "rows": 30,
+    "groups": 15,
+    "per_policy": {
+      "P005": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571,
+        "tp": 6,
+        "fp": 0,
+        "tn": 22,
+        "fn": 2
+      },
+      "P006": {
+        "precision": 0.7142857142857143,
+        "recall": 0.7142857142857143,
+        "f1": 0.7142857142857143,
+        "tp": 5,
+        "fp": 2,
+        "tn": 21,
+        "fn": 2
+      },
+      "P007": {
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666666,
+        "tp": 3,
+        "fp": 1,
+        "tn": 24,
+        "fn": 2
+      }
+    },
+    "micro": {
+      "precision": 0.8235294117647058,
+      "recall": 0.7,
+      "f1": 0.7567567567567568,
+      "tp": 14,
+      "fp": 3,
+      "tn": 67,
+      "fn": 6
+    },
+    "call_level_model_review": {
+      "precision": 0.875,
+      "recall": 0.7777777777777778,
+      "f1": 0.8235294117647058,
+      "tp": 14,
+      "fp": 2,
+      "tn": 10,
+      "fn": 4
+    },
+    "call_level_hybrid_review": {
+      "precision": 0.875,
+      "recall": 0.7777777777777778,
+      "f1": 0.8235294117647058,
+      "tp": 14,
+      "fp": 2,
+      "tn": 10,
+      "fn": 4
+    },
+    "missed_candidate_groups": [
+      {
+        "group": "f_coercion",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "f_insult",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "f_credit",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "f_forgive",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "f_elevate",
+        "missing": [
+          "P007"
+        ]
+      },
+      {
+        "group": "f_multi",
+        "missing": [
+          "P007"
+        ]
+      }
+    ]
+  },
+  "final": {
+    "rows": 30,
+    "groups": 15,
+    "per_policy": {
+      "P005": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "tp": 4,
+        "fp": 0,
+        "tn": 22,
+        "fn": 4
+      },
+      "P006": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8571428571428571,
+        "f1": 0.75,
+        "tp": 6,
+        "fp": 3,
+        "tn": 20,
+        "fn": 1
+      },
+      "P007": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1": 0.75,
+        "tp": 3,
+        "fp": 0,
+        "tn": 25,
+        "fn": 2
+      }
+    },
+    "micro": {
+      "precision": 0.8125,
+      "recall": 0.65,
+      "f1": 0.7222222222222222,
+      "tp": 13,
+      "fp": 3,
+      "tn": 67,
+      "fn": 7
+    },
+    "call_level_model_review": {
+      "precision": 0.875,
+      "recall": 0.7777777777777778,
+      "f1": 0.8235294117647058,
+      "tp": 14,
+      "fp": 2,
+      "tn": 10,
+      "fn": 4
+    },
+    "call_level_hybrid_review": {
+      "precision": 0.8823529411764706,
+      "recall": 0.8333333333333334,
+      "f1": 0.8571428571428571,
+      "tp": 15,
+      "fp": 2,
+      "tn": 10,
+      "fn": 3
+    },
+    "missed_candidate_groups": [
+      {
+        "group": "z_social",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "z_coercion",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "z_disburse",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "z_control",
+        "missing": [
+          "P007"
+        ]
+      },
+      {
+        "group": "z_mixed",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "z_mixed",
+        "missing": [
+          "P005",
+          "P007"
+        ]
+      }
+    ]
+  }
+}

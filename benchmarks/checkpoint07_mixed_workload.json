@@ -1,0 +1,104 @@
+{
+  "scope": "Synthetic instrumented/transcript fixtures; local service, hybrid model and transactional SQLite; no HTTP, audio, external AI, or production SLA.",
+  "timing": "Wall includes generation, validation, scheduling, auditing, persistence and result verification in memory; excludes model initialization and final database integrity checks. Latency includes batch queue wait, not HTTP.",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "logical_cpus": 5,
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "sqlite": "3.46.1",
+    "model_id": "5fb7b3599133619c",
+    "model_startup_seconds": 0.079
+  },
+  "runs": [
+    {
+      "workers": 2,
+      "calls": 1000,
+      "batch_size": 100,
+      "seed": 42,
+      "extra_turns": 12,
+      "suite": "mixed",
+      "scenario_counts": {
+        "safe": 39,
+        "early_disclosure": 50,
+        "wrong_customer": 38,
+        "secret_request": 47,
+        "revoked": 31,
+        "authorized_payment": 38,
+        "unapproved_payment": 36,
+        "replay": 49,
+        "amount_mismatch": 43,
+        "claim_verified": 39,
+        "missing_evidence": 40,
+        "transcript_only": 49,
+        "safe_customer_secret": 49,
+        "escalation_ok": 43,
+        "escalation_missing": 48,
+        "consent_ok": 39,
+        "consent_revoked": 44,
+        "consent_missing": 44,
+        "quote_ok": 53,
+        "quote_mismatch": 32,
+        "quote_missing": 49,
+        "context_promise": 47,
+        "context_override": 53
+      },
+      "wall_seconds": 5.531,
+      "calls_per_second": 180.788,
+      "success": 1000,
+      "errors": {},
+      "status_counts": {
+        "PASS": 261,
+        "FAIL": 457,
+        "REVIEW_REQUIRED": 282
+      },
+      "admission_to_completion_ms": {
+        "mean": 280.248,
+        "p50": 280.817,
+        "p95": 520.685,
+        "p99": 558.415,
+        "max": 580.655
+      },
+      "queue_wait_ms": {
+        "mean": 269.452,
+        "p50": 269.438,
+        "p95": 511.32,
+        "p99": 550.117,
+        "max": 572.82
+      },
+      "engine_only_ms": {
+        "mean": 4.136,
+        "p50": 3.921,
+        "p95": 5.308,
+        "p99": 8.12,
+        "max": 17.927
+      },
+      "mean_events": 26.6,
+      "mean_message_chars": 2503.32,
+      "dispatcher": {
+        "workers": 2,
+        "capacity": 100,
+        "in_flight": 0,
+        "running": 0,
+        "queued": 0,
+        "peak_in_flight": 100,
+        "peak_running": 2,
+        "accepted": 1000,
+        "completed": 1000,
+        "failed": 0,
+        "reused": 0,
+        "rejected_requests": 0,
+        "closed": false
+      },
+      "persisted_audits": 1000,
+      "unique_calls": 1000,
+      "db_integrity": "ok",
+      "foreign_key_errors": 0,
+      "rules_safety_mismatches": 0,
+      "result_digest": "350b9aecba667a60febe4f460ff525302a2d5be2f95cd83a0fcef632ad3990f2",
+      "verified": true
+    }
+  ],
+  "equivalent_results": true
+}

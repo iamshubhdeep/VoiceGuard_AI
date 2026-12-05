@@ -1,0 +1,171 @@
+{
+  "scope": "Hand-authored English synthetic data; not a production estimate. No test examples used for fitting or threshold selection.",
+  "python": "3.13.5",
+  "model_id": "4d45131d6cc835fa",
+  "thresholds": {
+    "P005": 0.5500000000000002,
+    "P006": 0.45000000000000007,
+    "P007": 0.5000000000000001
+  },
+  "train_rows": 62,
+  "train_groups": 28,
+  "validation": {
+    "rows": 25,
+    "groups": 14,
+    "per_policy": {
+      "P005": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "tp": 5,
+        "fp": 1,
+        "tn": 19,
+        "fn": 0
+      },
+      "P006": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "tp": 5,
+        "fp": 1,
+        "tn": 19,
+        "fn": 0
+      },
+      "P007": {
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333334,
+        "tp": 5,
+        "fp": 2,
+        "tn": 18,
+        "fn": 0
+      }
+    },
+    "micro": {
+      "precision": 0.7894736842105263,
+      "recall": 1.0,
+      "f1": 0.8823529411764706,
+      "tp": 15,
+      "fp": 4,
+      "tn": 56,
+      "fn": 0
+    },
+    "call_level_model_review": {
+      "precision": 0.7894736842105263,
+      "recall": 1.0,
+      "f1": 0.8823529411764706,
+      "tp": 15,
+      "fp": 4,
+      "tn": 6,
+      "fn": 0
+    },
+    "call_level_hybrid_review": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571,
+      "tp": 15,
+      "fp": 5,
+      "tn": 5,
+      "fn": 0
+    },
+    "missed_candidate_groups": []
+  },
+  "test": {
+    "rows": 35,
+    "groups": 16,
+    "per_policy": {
+      "P005": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692307692307693,
+        "tp": 5,
+        "fp": 0,
+        "tn": 27,
+        "fn": 3
+      },
+      "P006": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75,
+        "tp": 6,
+        "fp": 2,
+        "tn": 25,
+        "fn": 2
+      },
+      "P007": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334,
+        "tp": 5,
+        "fp": 1,
+        "tn": 28,
+        "fn": 1
+      }
+    },
+    "micro": {
+      "precision": 0.8421052631578947,
+      "recall": 0.7272727272727273,
+      "f1": 0.7804878048780488,
+      "tp": 16,
+      "fp": 3,
+      "tn": 80,
+      "fn": 6
+    },
+    "call_level_model_review": {
+      "precision": 0.875,
+      "recall": 0.7,
+      "f1": 0.7777777777777778,
+      "tp": 14,
+      "fp": 2,
+      "tn": 13,
+      "fn": 6
+    },
+    "call_level_hybrid_review": {
+      "precision": 0.7894736842105263,
+      "recall": 0.75,
+      "f1": 0.7692307692307693,
+      "tp": 15,
+      "fp": 4,
+      "tn": 11,
+      "fn": 5
+    },
+    "missed_candidate_groups": [
+      {
+        "group": "t_social_pressure",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "t_derision",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "t_derision",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "t_preapproved",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "t_disbursement",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "t_new_authority",
+        "missing": [
+          "P007"
+        ]
+      }
+    ]
+  }
+}

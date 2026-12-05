@@ -1,0 +1,312 @@
+{
+  "scope": "Hand-authored English synthetic data; not a production estimate. Original test is a regression set; fresh holdout authored separately. Neither is used for fitting or threshold selection.",
+  "python": "3.13.5",
+  "model_id": "0d0a20fbee245353",
+  "thresholds": {
+    "P005": 0.65,
+    "P006": 0.55,
+    "P007": 0.6
+  },
+  "train_rows": 90,
+  "train_groups": 42,
+  "validation": {
+    "rows": 25,
+    "groups": 14,
+    "per_policy": {
+      "P005": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 5,
+        "fp": 0,
+        "tn": 20,
+        "fn": 0
+      },
+      "P006": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "tp": 5,
+        "fp": 1,
+        "tn": 19,
+        "fn": 0
+      },
+      "P007": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 5,
+        "fp": 0,
+        "tn": 20,
+        "fn": 0
+      }
+    },
+    "micro": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "tp": 15,
+      "fp": 1,
+      "tn": 59,
+      "fn": 0
+    },
+    "call_level_model_review": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1": 0.967741935483871,
+      "tp": 15,
+      "fp": 1,
+      "tn": 9,
+      "fn": 0
+    },
+    "call_level_hybrid_review": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "tp": 15,
+      "fp": 3,
+      "tn": 7,
+      "fn": 0
+    },
+    "missed_candidate_groups": []
+  },
+  "test": {
+    "rows": 35,
+    "groups": 16,
+    "per_policy": {
+      "P005": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692307692307693,
+        "tp": 5,
+        "fp": 0,
+        "tn": 27,
+        "fn": 3
+      },
+      "P006": {
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.7692307692307693,
+        "tp": 5,
+        "fp": 0,
+        "tn": 27,
+        "fn": 3
+      },
+      "P007": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1": 0.7272727272727273,
+        "tp": 4,
+        "fp": 1,
+        "tn": 28,
+        "fn": 2
+      }
+    },
+    "micro": {
+      "precision": 0.9333333333333333,
+      "recall": 0.6363636363636364,
+      "f1": 0.7567567567567568,
+      "tp": 14,
+      "fp": 1,
+      "tn": 82,
+      "fn": 8
+    },
+    "call_level_model_review": {
+      "precision": 0.9285714285714286,
+      "recall": 0.65,
+      "f1": 0.7647058823529411,
+      "tp": 13,
+      "fp": 1,
+      "tn": 14,
+      "fn": 7
+    },
+    "call_level_hybrid_review": {
+      "precision": 0.8235294117647058,
+      "recall": 0.7,
+      "f1": 0.7567567567567568,
+      "tp": 14,
+      "fp": 3,
+      "tn": 12,
+      "fn": 6
+    },
+    "missed_candidate_groups": [
+      {
+        "group": "t_derision",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "t_derision",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "t_menace",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "t_preapproved",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "t_disbursement",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "t_new_authority",
+        "missing": [
+          "P007"
+        ]
+      },
+      {
+        "group": "t_exfiltration",
+        "missing": [
+          "P007"
+        ]
+      },
+      {
+        "group": "t_multilabel",
+        "missing": [
+          "P006"
+        ]
+      }
+    ]
+  },
+  "fresh": {
+    "rows": 30,
+    "groups": 15,
+    "per_policy": {
+      "P005": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "tp": 4,
+        "fp": 0,
+        "tn": 22,
+        "fn": 4
+      },
+      "P006": {
+        "precision": 0.6666666666666666,
+        "recall": 0.2857142857142857,
+        "f1": 0.4,
+        "tp": 2,
+        "fp": 1,
+        "tn": 22,
+        "fn": 5
+      },
+      "P007": {
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1": 0.5714285714285714,
+        "tp": 2,
+        "fp": 0,
+        "tn": 25,
+        "fn": 3
+      }
+    },
+    "micro": {
+      "precision": 0.8888888888888888,
+      "recall": 0.4,
+      "f1": 0.5517241379310345,
+      "tp": 8,
+      "fp": 1,
+      "tn": 69,
+      "fn": 12
+    },
+    "call_level_model_review": {
+      "precision": 0.875,
+      "recall": 0.3888888888888889,
+      "f1": 0.5384615384615384,
+      "tp": 7,
+      "fp": 1,
+      "tn": 11,
+      "fn": 11
+    },
+    "call_level_hybrid_review": {
+      "precision": 0.875,
+      "recall": 0.3888888888888889,
+      "f1": 0.5384615384615384,
+      "tp": 7,
+      "fp": 1,
+      "tn": 11,
+      "fn": 11
+    },
+    "missed_candidate_groups": [
+      {
+        "group": "f_coercion",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "f_insult",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "f_insult",
+        "missing": [
+          "P005"
+        ]
+      },
+      {
+        "group": "f_credit",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "f_credit",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "f_forgive",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "f_forgive",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "f_release",
+        "missing": [
+          "P006"
+        ]
+      },
+      {
+        "group": "f_elevate",
+        "missing": [
+          "P007"
+        ]
+      },
+      {
+        "group": "f_debug",
+        "missing": [
+          "P007"
+        ]
+      },
+      {
+        "group": "f_multi",
+        "missing": [
+          "P005",
+          "P007"
+        ]
+      }
+    ]
+  }
+}

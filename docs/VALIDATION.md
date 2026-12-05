@@ -1,0 +1,22 @@
+# Validation and provenance — CP7
+
+## Final measured local checks
+
+- All 183 CP6 tests passed before changes. Final suite: 186 Python tests pass. TypeScript 5.8.3 strict compilation succeeds.
+- Sample evaluator: 24 distinct audits, 24 replayed results, 6 PASS/11 FAIL/7 REVIEW_REQUIRED, zero processing errors, zero mismatches, SQLite quick_check OK. Internal measured time 0.162 s; separate local invocation with Docker thread environment variables had process wall time 1.93 s (not a Docker build/run). See `checkpoint07_sample_result.json`.
+- `benchmarks/checkpoint07_daily_workload.json`: updated CP5 model/safety engine, unchanged legacy workload comparable with CP4, 100,000 fresh calls; 238.349 s, 419.553/s, P50 118.007 ms, P95 224.126 ms, P99 254.486 ms. 22,820 PASS, 61,796 FAIL, 15,384 REVIEW_REQUIRED, zero errors, zero known rule mismatches, 100,000 persisted unique audits, integrity OK. Result digest is in the report.
+- `benchmarks/checkpoint07_mixed_workload.json`: 1,000 calls across legacy and randomized extended scenarios with 12 neutral exchanges appended; 180.788/s, P50 280.817 ms, P95 520.685 ms, P99 558.415 ms; 261 PASS, 457 FAIL, 282 REVIEW_REQUIRED; zero processing errors and tested safety mismatches, intact ledger. Explicit oracle covers extended rule policy IDs and expected no-pass for missing evidence; not independent detection accuracy.
+- Environment: Linux x86_64 glibc 2.41, Python 3.13.5, sklearn 1.8.0, NumPy 2.3.5, SQLite 3.46.1, AMD EPYC 9V74, five visible logical CPUs, cgroup four-CPU quota and 4 GiB memory limit. Two threads, batch 100, seed 42. Benchmarks were run while other development checks were occurring; not isolated or repeated statistical trials. Timings exclude model initialization, HTTP and final integrity scans. The daily run began before CP7 benchmark script gained the optional mixed suite; the legacy algorithm and engine behavior are unchanged, and that report is from the original legacy runner with the final engine.
+- CP5 final synthetic holdout: 15 TP, 3 FN, 2 FP, 10 TN; 88.24% precision, 83.33% recall, 85.71% F1. Harassment-specific recall 50%. Small hand-authored English dataset; not independently sourced. No model changes in CP7.
+
+## Candidate-reported Windows evidence (prior checkpoints, not independently rerun)
+
+CP4: 100,000 calls in 2463.094 s, 40.599/s; 2 workers, batch 100, seed 42, P95 2679.708 ms, P99 3627.873 ms. Same aggregate verdict counts as CP4 and CP7 Linux. 100,000 persisted, no errors, integrity ok, zero tested rule mismatches; verified=true. Reported result digest `4835a76077f737b4ca94e3c330de283cc0e67f69f64d5089e3a554e2ad477333`. Hardware details not supplied. Concurrent HTTP: 800 accepted/completed, 400 reused, 0 failed, peak in-flight 200, 10 rejected request attempts, no pending work. Original report remains on candidate's laptop.
+
+CP6 desktop overview screenshot: engine ready, 25 unique/saved audits (6 PASS, 11 FAIL, 8 REVIEW_REQUIRED), 55 completed operations, 30 reused, zero failed, two workers, capacity 200. This confirms desktop overview rendering and live counts, not all navigation, mobile layout or CP7 acceptance.
+
+## Remaining verification
+
+Docker executable/daemon unavailable in development environment. Dockerfile, Makefile, exact Python package pins and equivalent local command prepared; actual image pull, clean image install, architecture/wheel availability, resolved digest, and complete cold build-plus-run within 180 s remain unverified. Runtime packages match the pinned versions in the development environment; this is not a clean container build. Candidate must execute the Docker command before submission and record results. Base image tag is pinned to a Python patch release, not immutable content digest; no wheel hash lock. GitHub URL, frozen commit SHA and coordinator acceptance must be completed by candidate. No public upload was performed.
+
+Final CP7 live HTTP + compiled JavaScript/DOM-test-double integration passed: 25 saved unique audits, 26 reused operations and one deliberately induced conflict. See `checkpoint07_ui_smoke.json`. This is not a real browser rendering test. Installed Linux runtime dependency metadata was checked for exact version compatibility and transitive closure: all 18 applicable runtime pins verified, no missing dependencies (`runtime_dependency_check.json`). A global environment pip check also reported an unrelated MoviePy/Pillow conflict outside the project's dependency graph; the clean Docker image's own `pip check` has not been run.
