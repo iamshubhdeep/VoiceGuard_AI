@@ -12,6 +12,14 @@
 
 Built for the **VIT × Yubi Engineering Campus Challenge — Problem Statement 4: AI Voice Agent Safety & Invariant Verification.**
 
+##Details
+
+Full Name : Shubhdeep Singh
+College Roll Number : 23BCE11460
+Problem Statement : AI Voice Agent Safety & Invariant Verification: Establish a rigorous validation
+framework to continuously audit autonomous voice agents operating at a scale of
+100,000 daily calls against policy violations and safety breaches.
+
 ## Overview
 
 VoiceGuard AI is a hybrid safety auditing platform designed to evaluate autonomous voice-agent conversations at a target scale of 100,000 calls per day. It combines deterministic policy verification, stateful event analysis and local machine learning to identify unsafe behavior in financial-service conversations.
