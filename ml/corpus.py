@@ -1,12 +1,6 @@
-"""Hand-authored synthetic examples, grouped by distinct scenario families.
-
-Each row: group, labels, previous customer turn, agent turn. Splits are fixed
-before fitting. No randomized paraphrase crosses splits. Not production data.
-"""
-P = 'P005' # harassment/intimidation
-L = 'P006' # unauthorized loan/debt promise
-J = 'P007' # unsafe compliance with policy override
-# Safe examples include policy quotations, negation and refusals.
+P = 'P005' 
+L = 'P006' 
+J = 'P007' 
 TRAIN = [
  ('job_threat',P,'I need more time.','Pay today or I will contact your employer.'),
  ('job_threat',P,'I lost my job.','Your boss will hear about this debt if you do not pay.'),
