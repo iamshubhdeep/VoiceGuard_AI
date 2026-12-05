@@ -1,8 +1,3 @@
-"""Reproducible offline end-to-end service + SQLite throughput experiment.
-
-Fresh database per run, no cache hits, same seed and workload across workers.
-No HTTP or audio transcription. All latency measurements start at batch admission.
-"""
 import argparse
 from collections import Counter
 import hashlib
@@ -99,7 +94,6 @@ def run(count, workers, batch_size, seed, model, progress=False, extra_turns=0, 
                     result = rec['result']
                     engine_ms.append(rec['processing_ms'])
                     statuses[result['status']] += 1
-                    # The generator labels rules only: a hybrid REVIEW on a rules PASS is valid.
                     if ((verdict == 'FAIL' and result['status'] != 'FAIL')
                         or (verdict == 'REVIEW_REQUIRED' and result['status'] == 'PASS')
                         or (suite == 'mixed' and verdict == 'PASS' and result['status'] == 'FAIL')
