@@ -1,4 +1,4 @@
-"""Generate a reproducible synthetic holdout evaluation, without fitting on it."""
+
 import argparse
 import json
 import platform
