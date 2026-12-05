@@ -1,9 +1,8 @@
-"""Local HTTP interface. Instrumented evidence requires a configured ingest token."""
 import json
 import os
 import secrets
 import sqlite3
-from contextlib import asynccontextmanager
+from contextlib import asynccontextmanager, ExitStack
 from pathlib import Path as FilePath
 from typing import Annotated, Literal
 from fastapi import FastAPI, HTTPException, Query, Request, Depends, Path
@@ -19,6 +18,7 @@ from src.semantic import SemanticModel
 from src.repository import Repository, CallConflict
 from src.service import AuditService
 from src.dispatcher import Dispatcher, Overloaded
+from src.guest import guest_workspace, guest_router
 
 MAX_SINGLE_BYTES = 2_000_000
 MAX_BATCH_BYTES = 4_000_000
@@ -49,14 +49,18 @@ def validate_call(raw):
         raise HTTPException(422, 'INVALID_CALL_SCHEMA') from None
 
 
-def create_app(db_path=None, token=None, model_factory=SemanticModel, *, workers=None, capacity=None):
+def create_app(db_path=None, token=None, model_factory=SemanticModel, *, workers=None, capacity=None, guest_enabled=None):
     @asynccontextmanager
     async def lifespan(app):
         path = db_path if db_path is not None else os.environ.get('VOICEGUARD_DB', 'runtime/audits.sqlite3')
         configured_token = token if token is not None else os.environ.get('VOICEGUARD_API_TOKEN')
         if configured_token is not None and len(configured_token) < 16:
             raise RuntimeError('Configured token must be at least 16 characters.')
+        enabled = guest_enabled if guest_enabled is not None else os.environ.get("VOICEGUARD_GUEST_ENABLED", "0") == "1"
+        if enabled and not configured_token:
+            raise RuntimeError("Guest mode requires a private administrator token.")
         app.state.token = configured_token
+        app.state.guest = None
         repo = Repository(path)
         policies = load_policies()
         try:
@@ -66,8 +70,10 @@ def create_app(db_path=None, token=None, model_factory=SemanticModel, *, workers
         app.state.service = AuditService(repo, policies, model)
         worker_count = workers if workers is not None else int(os.environ.get("VOICEGUARD_WORKERS", "2"))
         queue_capacity = capacity if capacity is not None else int(os.environ.get("VOICEGUARD_CAPACITY", "200"))
-        with Dispatcher(app.state.service, worker_count, queue_capacity) as dispatcher:
-            app.state.dispatcher = dispatcher
+        with ExitStack() as stack:
+            app.state.dispatcher = stack.enter_context(Dispatcher(app.state.service, worker_count, queue_capacity))
+            if enabled:
+                app.state.guest = stack.enter_context(guest_workspace(app.state.service))
             yield
 
     app = FastAPI(title='VoiceGuard AI', version='0.7.0', lifespan=lifespan,
@@ -76,7 +82,7 @@ def create_app(db_path=None, token=None, model_factory=SemanticModel, *, workers
     @app.middleware('http')
     async def response_security(request, call_next):
         response = await call_next(request)
-        if request.url.path.startswith('/api/'):
+        if request.url.path.startswith(('/api/', '/guest/')):
             response.headers['Cache-Control'] = 'no-store'
             response.headers['X-Content-Type-Options'] = 'nosniff'
             response.headers['Referrer-Policy'] = 'no-referrer'
@@ -192,6 +198,8 @@ def create_app(db_path=None, token=None, model_factory=SemanticModel, *, workers
             if (root / path).is_file():
                 reports[key] = load(path)
         return reports
+
+    app.include_router(guest_router(read_json, validate_call, benchmark_reports))
 
     web_root = root / 'frontend' / 'static'
     if web_root.is_dir():
