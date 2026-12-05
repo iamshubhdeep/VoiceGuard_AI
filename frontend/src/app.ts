@@ -1,4 +1,3 @@
-/** Same-origin dashboard; never persist the token or raw transcript in browser storage. */
 type Verdict = 'PASS'|'FAIL'|'REVIEW_REQUIRED';
 type Page = 'overview'|'playground'|'history'|'policies'|'performance'|'detail';
 type Finding = {policy_id:string;severity:string;event_seq:number;reason:string};
