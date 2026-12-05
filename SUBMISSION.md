@@ -3,7 +3,7 @@
 **Candidate Name:** Shubhdeep Singh <br>
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE11460 <br>
 **GitHub Repository Link:** https://github.com/iamshubhdeep/VoiceGuard_AI <br>
-**Live Demo:** https://voiceguard-ai-8s3j.onrender.com/m/
+**Live Demo:** https://voiceguard-ai-8s3j.onrender.com/
 
 ## 1. Problem Definition
 
